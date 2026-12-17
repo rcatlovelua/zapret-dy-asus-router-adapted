@@ -1,5 +1,8 @@
 <div align="center">
-
+# НЕ СКАЧИВАЙ ЭТО! 
+   
+> [!CAUTION] Проект архивирован и опубликован теперь только с надеждой на форк
+   
 # zapret-dy-asus-router-adapted
 
 **Адаптированная сборка zapret для роутеров ASUS на Asuswrt / Asuswrt-Merlin / Padavan**
